@@ -5,8 +5,7 @@ I'm a second-year Computer Science and Engineering student at Sathyabama Univers
 I'm learning programming and building small projects as I improve my skills.
 
 ### Currently learning
-- Python
-- Java
+- Python and programming fundamentals
 - Data analysis and machine learning basics
 - Web development
 
@@ -17,4 +16,3 @@ I'm learning programming and building small projects as I improve my skills.
 - Titanic survival prediction
 
 I use GitHub to practise, keep track of my work, and learn by building projects.
-
